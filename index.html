@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Web Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>Web Quiz (HTML, CSS, JS)</h1>
+    <p id="user-name-display"></p>
+
+    <div id="quiz-box">
+      <p id="question"></p>
+      <div id="options"></div>
+      <button id="next-btn">Next</button>
+    </div>
+
+    <div id="result-box" style="display: none;">
+      <h2 id="result"></h2>
+      <button onclick="location.reload()">Retake Quiz</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
